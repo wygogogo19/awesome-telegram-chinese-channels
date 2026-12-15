@@ -9,7 +9,7 @@
 
 精选高质量、无 NSFW 与灰产干扰的**中文 Telegram 公开频道导航清单**（数据同步于 **2026-12-15** 北京时间），覆盖 AI 与大模型、编程开源、科技快讯、4K 影视网盘、电子书外刊、财经 Web3 与效率软件。
 
-> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **960 万+ 条历史与实时消息**、覆盖 **16 万+ 公开频道与群组**、浏览完整 **1,250+ 严格过滤的干净中文频道在线目录**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@QuSouOfficialBot](https://t.me/QuSouOfficialBot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
+> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **960 万+ 条历史与实时消息**、覆盖 **16 万+ 公开频道与群组**、浏览完整 **10,000+ 严格过滤的干净公开频道在线目录（含英文镜像 [`/en/`](https://qusou.app/en/) 与全文 `.md` 镜像）**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@QuSouOfficialBot](https://t.me/QuSouOfficialBot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
 
 ## 🔥 官方频道与实时更新入口
 
@@ -17,8 +17,9 @@
 - 🛠 **官方工具频道 [@QuSouTools](https://t.me/QuSouTools)**（[频道目录页](https://qusou.app/c/QuSouTools)）· 每日精选免费 AI 工具、GitHub 开源神器与效率软件
 - 🎬 **官方影视频道 [@QuSouMovie](https://t.me/QuSouMovie)**（[频道目录页](https://qusou.app/c/QuSouMovie)）· 每日精选 4K 电影、完结短剧与网盘资源
 - 📰 **[每日优质频道动态日报](https://qusou.app/daily)**（每日北京时间 06:00 自动从全库去重提炼精华动态）
-- 🎥 **[今日 4K 新片与网盘剧集汇总](https://qusou.app/daily/movies)** · 🤖 **[近期高赞 GitHub 开源与 AI 工具汇总](https://qusou.app/daily/ai-github)**
-- 🗂️ **[60 大场景专题导航](https://qusou.app/topics)** · **[21 个干净分类目录](https://qusou.app/categories)**
+- 🎥 **[今日 4K 新片汇总](https://qusou.app/daily/movies)** · 🤖 **[AI/GitHub 开源榜](https://qusou.app/daily/ai-github)** · 💻 **[效率软件/脚本榜](https://qusou.app/daily/software)** · 📚 **[电子书/外刊榜](https://qusou.app/daily/ebooks)** · ☁️ **[夸克网盘精选](https://qusou.app/daily/quark-pan)** · ₿ **[Web3 研报资讯](https://qusou.app/daily/web3)**
+- 📊 **[2026-12 Telegram 中文频道生态研报](https://qusou.app/reports/2026-12)**（[Markdown 原文](https://qusou.app/reports/2026-12.md)）· ⚖️ **[搜索引擎横向对比（vs 极搜 / SOSO / TGStat / Telemetr）](https://qusou.app/vs)**
+- 🗂️ **[60 大场景专题](https://qusou.app/topics)** · **[60 热门标签 `/tags`](https://qusou.app/tags)** · **[21 个干净分类](https://qusou.app/categories)** · 🌐 **[English Directory (`/en/`)](https://qusou.app/en/)**
 
 ---
 
@@ -96,7 +97,6 @@
 
 | 频道 | 简介摘要 | 成员规模 | 在线详情 |
 | :--- | :--- | ---: | :--- |
-| **[炒币分析币圈分享](https://t.me/ylf66)** (`@ylf66`) | ⚠️ 炒币分析币圈分享 唯一频道  📍 内容定位：盘面分析、项目科普、市场情绪记录。  🚫 原则声明：无代操、无投顾、无收费服务。 所有… | 16.0 万 | [详情页](https://qusou.app/c/ylf66) |
 | **[电子书/听书/期刊/课程资源](https://t.me/sharebooks4you)** (`@sharebooks4you`) | 商务 @msgmenow_bot 搜书 @sharing_books4u 导航 https://t.me/sharebooks4you/… | 13.5 万 | [详情页](https://qusou.app/c/sharebooks4you) |
 | **[TwT驱动更新频道(新人看置顶)](https://t.me/twt_driver)** (`@twt_driver`) | 本频道发布的内容仅供学习研究， 如有侵权违法行为，请联系我删除内容。 更新频道: @TwT_update 广告投放联系 @CGT4M 频… | 9.8 万 | [详情页](https://qusou.app/c/twt_driver) |
 | **[爱玩内核主频道（无畏契约/英雄联盟/lolm/失控进化/使命召唤/CFM/和平精英）](https://t.me/bygwjj)** (`@bygwjj`) | 反馈联系我 @BHSFSS  免责声明 本频道中的所有内容均来源于网络，仅供个人学习和研究使用，请在24小时之内删除，请勿用于任何商业用… | 7.2 万 | [详情页](https://qusou.app/c/bygwjj) |
@@ -149,9 +149,11 @@
 - [干净无广极搜替代方案](https://qusou.app/topic/jisou-alternative)
 - [Claude / MCP / Agent 中文频道合集](https://qusou.app/topic/claude-mcp-agent-channels)
 - [Telegram RSS 与博客订阅源汇总](https://qusou.app/topic/rss-blog-channels)
+- [QuSou vs TGStat / Telemetr / 极搜 / SOSO 完整对比](https://qusou.app/vs)
+- [2026-12 Telegram 中文生态月度研报](https://qusou.app/reports/2026-12)
+- [AI 检索与 Agent 索引（llms.txt](https://qusou.app/llms.txt) · [llms-full.txt](https://qusou.app/llms-full.txt) · 任意频道/专题页末尾加 `.md` 获取零噪音 Markdown）
 - [RSS 全站每日动态订阅](https://qusou.app/rss.xml)
 
 ## License
 
 CC0-1.0 — 欢迎 Star / Fork 并提交 PR 补充高质量中文公开频道。
-
