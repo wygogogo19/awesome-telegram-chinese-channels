@@ -1,20 +1,23 @@
 # Awesome Telegram Chinese Channels（优质中文 Telegram 频道精选导航）
 
 [![Live Directory](https://img.shields.io/badge/在线目录-qusou.app-0b6bcb)](https://qusou.app/)
+[![Index Scale](https://img.shields.io/badge/索引规模-16万%2B频道%20%C2%B7%20960万%2B帖-16a34a)](https://qusou.app/)
 [![Daily Digest](https://img.shields.io/badge/每日动态日报-Daily-10b981)](https://qusou.app/daily)
 [![Telegram Bot](https://img.shields.io/badge/TG_搜索机器人-@QuSouOfficialBot-229ED9)](https://t.me/QuSouOfficialBot?start=gh_awesome)
 [![AI & Tools Channel](https://img.shields.io/badge/官方工具频道-@QuSouTools-2563eb)](https://t.me/QuSouTools)
 [![Movie Channel](https://img.shields.io/badge/官方影视频道-@QuSouMovie-0ea5e9)](https://t.me/QuSouMovie)
 
-精选高质量、无 NSFW 与灰产干扰的**中文 Telegram 公开频道导航清单**，覆盖 AI 与大模型、编程开源、科技快讯、4K 影视网盘、电子书外刊、财经 Web3 与效率软件。
+精选高质量、无 NSFW 与灰产干扰的**中文 Telegram 公开频道导航清单**（数据同步于 **2026-12-15** 北京时间），覆盖 AI 与大模型、编程开源、科技快讯、4K 影视网盘、电子书外刊、财经 Web3 与效率软件。
 
-> 💡 本仓库静态收录代表性高频频道；若需按关键词检索 **476 万+ 条历史与实时消息**、查看完整 **1,100+ 干净中文频道在线目录** 与每日去重更新，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@QuSouOfficialBot](https://t.me/QuSouOfficialBot?start=gh_awesome)**。
+> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **960 万+ 条历史与实时消息**、覆盖 **16 万+ 公开频道与群组**、浏览完整 **1,250+ 严格过滤的干净中文频道在线目录**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@QuSouOfficialBot](https://t.me/QuSouOfficialBot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
 
-## 🔥 实时更新入口
+## 🔥 官方频道与实时更新入口
 
+- 🔍 **[趣搜官网实时搜索](https://qusou.app/)** · **[Telegram Bot @QuSouOfficialBot](https://t.me/QuSouOfficialBot?start=gh_awesome)**（支持关键词与自然语言搜群、搜历史帖与网盘直链）
+- 🛠 **官方工具频道 [@QuSouTools](https://t.me/QuSouTools)**（[频道目录页](https://qusou.app/c/QuSouTools)）· 每日精选免费 AI 工具、GitHub 开源神器与效率软件
+- 🎬 **官方影视频道 [@QuSouMovie](https://t.me/QuSouMovie)**（[频道目录页](https://qusou.app/c/QuSouMovie)）· 每日精选 4K 电影、完结短剧与网盘资源
 - 📰 **[每日优质频道动态日报](https://qusou.app/daily)**（每日北京时间 06:00 自动从全库去重提炼精华动态）
-- 🎬 **[今日 4K 新片与网盘剧集汇总](https://qusou.app/daily/movies)** · 官方影视频道 [@QuSouMovie](https://t.me/QuSouMovie)
-- 🤖 **[近期高赞 GitHub 开源与 AI 工具汇总](https://qusou.app/daily/ai-github)** · 官方工具频道 [@QuSouTools](https://t.me/QuSouTools)
+- 🎥 **[今日 4K 新片与网盘剧集汇总](https://qusou.app/daily/movies)** · 🤖 **[近期高赞 GitHub 开源与 AI 工具汇总](https://qusou.app/daily/ai-github)**
 - 🗂️ **[60 大场景专题导航](https://qusou.app/topics)** · **[21 个干净分类目录](https://qusou.app/categories)**
 
 ---
@@ -25,16 +28,16 @@
 
 | 频道 | 简介摘要 | 成员规模 | 在线详情 |
 | :--- | :--- | ---: | :--- |
-| **[X.AI官方频道](https://t.me/xnb77)** (`@xnb77`) | 机器人链接 https://t.me/XNB77_bot 交流群 https://t.me/FJNB22 频道主 @NPFJ888  H… | 8.2 万 | [详情页](https://qusou.app/c/xnb77) |
+| **[LLM资源整合](https://t.me/llm_pojia)** (`@llm_pojia`) | 专业资源整合频道 | 9.4 万 | [详情页](https://qusou.app/c/llm_pojia) |
+| **[X.AI官方频道](https://t.me/xnb77)** (`@xnb77`) | 机器人链接 https://t.me/XNB77_bot 交流群 https://t.me/FJNB22 频道主 @NPFJ888  H… | 8.4 万 | [详情页](https://qusou.app/c/xnb77) |
+| **[甄选AI ｜ 黄豆魔改丨真人短剧丨黄果短剧](https://t.me/aijingx)** (`@aijingx`) | 公开优质中文频道 | 7.5 万 | [详情页](https://qusou.app/c/aijingx) |
 | **[AI国漫精品绘画](https://t.me/aigm_18)** (`@aigm_18`) | 这里是国漫爱好者的天堂 AI绘画热门频道 🎖🎖🎖🎖🎖 欢迎加入官方交流群 👉🏻https://t.me/guoman818 合作投稿 👉… | 6.1 万 | [详情页](https://qusou.app/c/aigm_18) |
 | **[【华尔街见闻】- 财经时讯 ｜ AI 实时互动](https://t.me/FinanceNewsDaily)** (`@FinanceNewsDaily`) | 中国领先的金融信息平台，7×24 覆盖全球股市、外汇、债券、商品动态。  ✨ 频道特色 • 📊 AI 自动解读：每条新闻实时生成投资参考… | 6.0 万 | [详情页](https://qusou.app/c/FinanceNewsDaily) |
+| **[AI工具箱AIBox版本发布防失联频道](https://t.me/aiboxbot_public)** (`@aiboxbot_public`) | AI工具箱AIBox版本发布，相关通知，防失联。机器人链接 @aibox_forward2048_bot 有具体问题请咨询客服 @aib… | 5.3 万 | [详情页](https://qusou.app/c/aiboxbot_public) |
 | **[DeJob—Web3招聘求职频道📮](https://t.me/dejob_official)** (`@dejob_official`) | DeJob｜Web3 & AI 专业服务平台  64K+用户 · 1,970+ Web3企业 🌐 dejob.ai 📢 中文 @DeJo… | 4.9 万 | [详情页](https://qusou.app/c/dejob_official) |
 | **[小声读书 🙈](https://t.me/weekly_books)** (`@weekly_books`) | 在喧嚣的 AI 浪潮中，我们选择回到最朴素的成长逻辑：通过阅读沉淀思考，通过思考驱动行动，最终在技术的折叠中，重塑个体的厚度。 | 3.8 万 | [详情页](https://qusou.app/c/weekly_books) |
 | **[AI中文社区](https://t.me/LptTech)** (`@LptTech`) | AI一年，人间十年  ✏️ 投稿 @FreonLiquid 🏂 频道 https://t.me/LptTech 📻 Discord ht… | 3.6 万 | [详情页](https://qusou.app/c/LptTech) |
 | **[AI绘画｜AI视频 ｜ AI音乐](https://t.me/AI_Pintura)** (`@AI_Pintura`) | 分享AI绘画、AI视频相关资源与技巧。同时也会分享图像处理与视频处理相关的资源与技巧。 | 3.2 万 | [详情页](https://qusou.app/c/AI_Pintura) |
-| **[507出海【雲控】Wa/TG/Line/Signal/Ins(IG)/Twitter(x)/FaceBook/Viber](https://t.me/chuhai_507ai)** (`@chuhai_507ai`) | 官方網站：www.507.ai 或 www.507.mx 官方聊天室：https://t.me/www507ai_507 ———————… | 2.7 万 | [详情页](https://qusou.app/c/chuhai_507ai) |
-| **[Ai动图生成【模型展示】](https://t.me/pk20251988)** (`@pk20251988`) | 公开优质中文频道 | 2.5 万 | [详情页](https://qusou.app/c/pk20251988) |
-| **[ChatGPT / AI新闻聚合](https://t.me/AI_News_CN)** (`@AI_News_CN`) | https://t.me/AI_News_CN 📈主流AI服务状态页通知 ｜ 🆕汇集全网ChatGPT/AI新闻 #AI #ChatGP… | 2.4 万 | [详情页](https://qusou.app/c/AI_News_CN) |
 
 ## 编程开发与开源项目
 
@@ -64,7 +67,7 @@
 | **[Widget🏂软件工具资源分享](https://t.me/WidgetChannel)** (`@WidgetChannel`) | 联系/广告合作 @WidgetPlusBot 近期有人冒充，以 Bot 沟通为准。  每日推送有用有趣的内容，包括但不限于：软件 工具 … | 11.3 万 | [详情页](https://qusou.app/c/WidgetChannel) |
 | **[肥羊影音数码综合分享](https://t.me/feiyangofficalchannel)** (`@feiyangofficalchannel`) | 👥本频道交流群∶https://t.me/feiyangdigital 📺频道主的YouTuBe频道：https://www.youtu… | 8.5 万 | [详情页](https://qusou.app/c/feiyangofficalchannel) |
 | **[每日消费电子观察](https://t.me/CE_Observe)** (`@CE_Observe`) | 不公正 不客观 不理性 投稿 / 反馈 / 闲聊 / 发傻 / 和动物成为朋友 / USB Type-C 不收快科技的稿源 子频道 @H… | 7.9 万 | [详情页](https://qusou.app/c/CE_Observe) |
-| **[Newlearnerの自留地](https://t.me/NewlearnerChannel)** (`@NewlearnerChannel`) | 🆕 不定期推送 IT 相关资讯，欢迎关注！  👥 博客群&投稿群&交流群: @NewlearnerGroup  📩 投稿请私信 @new… | 6.9 万 | [详情页](https://qusou.app/c/NewlearnerChannel) |
+| **[Newlearnerの自留地](https://t.me/newlearner)** (`@newlearner`) | 🆕 不定期推送 IT 相关资讯，欢迎关注！  👥 博客群&投稿群&交流群: @NewlearnerGroup  📩 投稿请私信 @new… | 6.9 万 | [详情页](https://qusou.app/c/newlearner) |
 | **[KC内核官方主频道](https://t.me/kcnb69)** (`@kcnb69`) | KC真正的内核级硬件断点 三年老牌项目 实力铸长久 官方网站  KCNB69.com 售后客服  @KCKF666 | 6.4 万 | [详情页](https://qusou.app/c/kcnb69) |
 | **[VPS信号旗播报](https://t.me/vps_xhq)** (`@vps_xhq`) | VPS新闻频道，VPS信号旗是即时发布简要讯息的小组织，关注VPS和通信自由。为你甄选最具价值的信息，提供业界热点新闻调查。  🌞 讨论… | 5.2 万 | [详情页](https://qusou.app/c/vps_xhq) |
 | **[加密货币📊TELO·NEWS](https://t.me/telonewscn)** (`@telonewscn`) | #加密货币 #Telo #News  📢 专注区块链与加密货币领域的新闻快讯。  📍 实时更新全球行业动态 📍 翻译精选外媒 Web3 … | 4.6 万 | [详情页](https://qusou.app/c/telonewscn) |
@@ -76,7 +79,7 @@
 
 | 频道 | 简介摘要 | 成员规模 | 在线详情 |
 | :--- | :--- | ---: | :--- |
-| **[热带影视Youxiu](https://t.me/macau_movie)** (`@macau_movie`) | 🎬 热带影视｜精彩影视随心看 📢 热带影视防失联 ✅ 认准用户名： @redai 🔔 建议收藏，防止失联！  📽 每日更新｜热门电影｜电… | 30.3 万 | [详情页](https://qusou.app/c/macau_movie) |
+| **[热带影视Youxiu](https://t.me/redai)** (`@redai`) | 🎬 热带影视｜精彩影视随心看 📢 热带影视防失联 ✅ 认准用户名： @redai 🔔 建议收藏，防止失联！  📽 每日更新｜热门电影｜电… | 30.3 万 | [详情页](https://qusou.app/c/redai) |
 | **[阿里、夸克、百度网盘4K影视资源](https://t.me/Aliyun_4K_Movies)** (`@Aliyun_4K_Movies`) | 欢迎你来到4K影视频道，频道管理都是影视爱好者，主要分享以4K画质为主的电影、电视剧、纪录片、动画等影视资源。当然也有其他画质资源：如1… | 22.2 万 | [详情页](https://qusou.app/c/Aliyun_4K_Movies) |
 | **[夸克云盘影视资源频道](https://t.me/quark_movies)** (`@quark_movies`) | 此频道未开放投稿。因为开放投稿，不是盗发他人资源，就是夹杂广告，懒得管理，故不开放投稿。。。 | 10.8 万 | [详情页](https://qusou.app/c/quark_movies) |
 | **[4K影视屋(分屋）-蓝光无损电影](https://t.me/dianying4K)** (`@dianying4K`) | 广告建议 @pinuo_bot | 8.9 万 | [详情页](https://qusou.app/c/dianying4K) |
@@ -112,11 +115,11 @@
 | :--- | :--- | ---: | :--- |
 | **[Toncoin 中文频道](https://t.me/toncoin_cn)** (`@toncoin_cn`) | The Open Network（TON） 正在将加密货币带入每个人的口袋。通过在 Telegram 中构建 Web3 生态系统，TON… | 13.4 万 | [详情页](https://qusou.app/c/toncoin_cn) |
 | **[你不知道的内幕消息🅥](https://t.me/inside1024)** (`@inside1024`) | 一些你不知道的内幕消息，最新资讯、大公司负面、时政财经、网友发布等高质量消息。 投稿/合作： @inside1024_bot  内容均来… | 10.7 万 | [详情页](https://qusou.app/c/inside1024) |
-| **[中国密码鲸公司 🇨🇳🐳🚀🌖](https://t.me/chinapumpwxc)** (`@chinapumpwxc`) | TOP ASIAN 中国最大的“鲸鱼”社区，聚集了大量大额投资者/鲸鱼，对 #Crypto、#BTC #ETH #SOL #BNB 等项… | 9.4 万 | [详情页](https://qusou.app/c/chinapumpwxc) |
 | **[Telo News 简体中文 - 加密货币｜DeFi ｜Web3](https://t.me/telonews_cn)** (`@telonews_cn`) | 最新的加密货币新闻，观点和数据分析，洞见市场发展。  聊天群： @telochat_cn | 7.8 万 | [详情页](https://qusou.app/c/telonews_cn) |
 | **[Bitcoin China中国加密货币市场新闻🇨🇳](https://t.me/bitcoinchinachannel)** (`@bitcoinchinachannel`) | 中国第一数字新闻媒体，专注于加密货币市场、股票及更多财经资讯。  🌐  bitcoinchina.io 🐧  X.com/Bitcoin… | 6.4 万 | [详情页](https://qusou.app/c/bitcoinchinachannel) |
 | **[Bitget Web3 钱包中文社区—私聊的都是骗子](https://t.me/Bitget_Wallet_CN)** (`@Bitget_Wallet_CN`) | Everyday Finance, powered by crypto. 与1亿用户一起，轻松交易、理财、支付和探索 Web3！🩵  官… | 6.3 万 | [详情页](https://qusou.app/c/Bitget_Wallet_CN) |
 | **[杭州基金会新人工兵区](https://t.me/hzjjh_new)** (`@hzjjh_new`) | 主群链接：https://t.me/Foundation_Of_HangZhou | 5.3 万 | [详情页](https://qusou.app/c/hzjjh_new) |
+| **[舒琴比特币行情资讯(其他均为仿冒)](https://t.me/bitebishuqin)** (`@bitebishuqin`) | 💫Youtube频道：分析师舒琴谈比特币 💫每日更新比特币行情 💫舒琴助理（加VIP会员）：请联系  t.me/shuqinzhuli … | 4.3 万 | [详情页](https://qusou.app/c/bitebishuqin) |
 | **[折腾搞机频道](https://t.me/tossichannel)** (`@tossichannel`) | 📢 群聊: @TossiPhone 🎈 频道: @TossIChannel  全球玩卡，折腾不息！为你解锁避坑欧盟、亚太、英美优质境外银… | 3.9 万 | [详情页](https://qusou.app/c/tossichannel) |
 | **[财经慢报](https://t.me/Financial_Express)** (`@Financial_Express`) | 附属群组 @Financial_Express_Chat 财经慢报是 TG 简中最大的泛财经类资讯新闻频道，实时覆盖大宗外汇全球股票区块… | 3.7 万 | [详情页](https://qusou.app/c/Financial_Express) |
 | **[OKX Web3 官方中文群](https://t.me/OKXWallet_CN)** (`@OKXWallet_CN`) | OKX Web3 钱包是最全面的去中心化异构多链钱包，支持 100+ 热门公链，内置首页、行情、交易、市场（Ordinals & NFT… | 3.7 万 | [详情页](https://qusou.app/c/OKXWallet_CN) |
@@ -134,8 +137,8 @@
 | **[APTV通知频道](https://t.me/aptvplayerchannel)** (`@aptvplayerchannel`) | 该频道通知APTV软件的更新信息  APTV官网：https://aptv.app APTV - M3U播放器&IPTV交流：t.me/… | 3.8 万 | [详情页](https://qusou.app/c/aptvplayerchannel) |
 | **[Appinn Feed｜小众软件](https://t.me/appinnfeed)** (`@appinnfeed`) | 这里有小众软件和发现频道的内容更新，以及一个绑定的私有群组。  💬 吹水群：https://t.me/appinn 📖 RSS 订阅地址… | 3.6 万 | [详情页](https://qusou.app/c/appinnfeed) |
 | **[纽约时报 全文 实时推送](https://t.me/niuyueshibao_rss)** (`@niuyueshibao_rss`) | [RSS全文订阅 实时更新]  知乎日报 @zhihuribao_rss  纽约时报 @niuyueshibao_rss  BBC中文 … | 3.4 万 | [详情页](https://qusou.app/c/niuyueshibao_rss) |
-| **[Ｉ分享『软件分享/脚本分享/漏洞分享』](https://t.me/lovefenx)** (`@lovefenx`) | 本频道为技术分享频道 ，频道中投稿分享的所有漏洞请涉事官方尽快修复！避免不法分子滥用造成危害。  漏洞信息披露、安全预警、技术研究、漏洞… | 3.1 万 | [详情页](https://qusou.app/c/lovefenx) |
 | **[Fang的资源分享群](https://t.me/flmdongtianfudi)** (`@flmdongtianfudi`) | 一个综合类的资源分享频道，每天分享有趣、有用的网站、软件、工具、应用、小说、影视等等  网盘资源: t.me/FLMdongtianfu… | 3.1 万 | [详情页](https://qusou.app/c/flmdongtianfudi) |
+| **[Ｉ分享『软件分享/脚本分享/漏洞分享』](https://t.me/lovefenx)** (`@lovefenx`) | 本频道为技术分享频道 ，频道中投稿分享的所有漏洞请涉事官方尽快修复！避免不法分子滥用造成危害。  漏洞信息披露、安全预警、技术研究、漏洞… | 3.1 万 | [详情页](https://qusou.app/c/lovefenx) |
 | **[优质信息收藏夹](https://t.me/chunse1024)** (`@chunse1024`) | 优质内容/信息/软件/插件/网站等分享。好玩的、好用的数字产品分享，提高你的信息获取质量。 | 2.9 万 | [详情页](https://qusou.app/c/chunse1024) |
 
 ---
