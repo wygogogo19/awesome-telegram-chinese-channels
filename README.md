@@ -1,20 +1,26 @@
 # Awesome Telegram Chinese Channels（优质中文 Telegram 频道精选导航）
 
 [![Live Directory](https://img.shields.io/badge/在线目录-qusou.app-0b6bcb)](https://qusou.app/)
-[![Index Scale](https://img.shields.io/badge/索引规模-22万%2B频道%20%C2%B7%203200万%2B帖-16a34a)](https://qusou.app/)
+[![Index Scale](https://img.shields.io/badge/索引规模-23万%2B频道%20%C2%B7%203900万%2B帖-16a34a)](https://qusou.app/)
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-app.qusou%2Ftelegram--search-111827)](https://registry.modelcontextprotocol.io/v0/servers?search=app.qusou)
+[![English Directory](https://img.shields.io/badge/English_Directory-%2Fen%2F-2563eb)](https://qusou.app/en/)
 [![MCP Server](https://img.shields.io/badge/Remote_MCP-qusou.app%2Fmcp-7c3aed)](https://qusou.app/mcp)
 [![Daily Digest](https://img.shields.io/badge/每日动态日报-Daily-10b981)](https://qusou.app/daily)
 [![Telegram Bot](https://img.shields.io/badge/TG_搜索机器人-@QuSouOfficialBot-229ED9)](https://t.me/QuSouOfficialBot?start=gh_awesome)
 [![AI & Tools Channel](https://img.shields.io/badge/官方工具频道-@QuSouTools-2563eb)](https://t.me/QuSouTools)
 [![Movie Channel](https://img.shields.io/badge/官方影视频道-@QuSouMovie-0ea5e9)](https://t.me/QuSouMovie)
 
+> **English Overview** — Curated directory of clean, high-signal Chinese & global public Telegram channels (NSFW & spam filtered), powered by **[QuSou](https://qusou.app/en/)** (**230K+ public channels & groups**, **39M+ indexed posts**, updated **2026-12-17**).
+> - **Remote MCP (`v2.1.0`, Streamable HTTP, Spec `2025-11-25`)**: `https://qusou.app/mcp` — **9 read-only tools** (full-text search, channel discovery, trends, alpha radar, scam check, channel dossiers, daily boards) with `outputSchema`, `readOnlyHint`, and `qusou://` Resources. **100 free calls/day/IP** (no signup, no API key), then x402 v2 USDC (Base/Solana) or prepaid API key ([Docs](https://qusou.app/developers) · [Official MCP Registry `app.qusou/telegram-search`](https://registry.modelcontextprotocol.io/v0/servers?search=app.qusou)).
+> - **One-line Claude Code setup**: `claude mcp add --transport http qusou https://qusou.app/mcp`
+
 精选高质量、无 NSFW 与灰产干扰的**中文 Telegram 公开频道导航清单**（数据同步于 **2026-12-17** 北京时间），覆盖 AI 与大模型、编程开源、科技快讯、4K 影视网盘、电子书外刊、财经 Web3 与效率软件。
 
-> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **3,200 万+ 条历史与实时消息**、覆盖 **22 万+ 公开频道与群组**、浏览完整 **10,000+ 严格过滤的干净公开频道在线目录（含英文镜像 [`/en/`](https://qusou.app/en/) 与全文 `.md` 镜像）**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@QuSouOfficialBot](https://t.me/QuSouOfficialBot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
+> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **3,900 万+ 条历史与实时消息**、覆盖 **23 万+ 公开频道与群组**、浏览完整 **10,000+ 严格过滤的干净公开频道在线目录（含英文镜像 [`/en/`](https://qusou.app/en/) 与全文 `.md` 镜像）**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@QuSouOfficialBot](https://t.me/QuSouOfficialBot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
 
 ## 🤖 AI Agent / Remote MCP 一行接入（v2.1.0 · Spec `2025-11-25`）
 
-直接把 **3,200 万+ 去重 Telegram 实时库** 接入 **Claude Code / Cursor / Windsurf / OpenClaw**：
+直接把 **3,900 万+ 去重 Telegram 实时库** 接入 **Claude Code / Cursor / Windsurf / OpenClaw**：
 
 - **Streamable HTTP Endpoint**：`https://qusou.app/mcp`（免注册、免 API Key；每 IP 每日 **100 次免费调用**，`list_topics_and_categories` 永久免费，超额支持 Base/Solana USDC **x402 v2** 按次微支付或[开发者页](https://qusou.app/developers)预付 API Key）
 - **9 个只读工具（含 `outputSchema` / `readOnlyHint` 与 `qusou://` Resources）**：`search_telegram_posts`、`search_telegram_channels`、`get_channel_digest`、`get_daily_board`、`get_keyword_trends`、`check_scam_risk`、`get_channel_dossier`、`get_alpha_radar`、`list_topics_and_categories`
