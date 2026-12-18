@@ -7,13 +7,13 @@
 [![MCP Server](https://img.shields.io/badge/Remote_MCP-qusou.app%2Fmcp-7c3aed)](https://qusou.app/mcp)
 [![Daily Digest](https://img.shields.io/badge/每日动态日报-Daily-10b981)](https://qusou.app/daily)
 [![For Owners](https://img.shields.io/badge/群主免费曝光-/creators-ea580c)](https://qusou.app/creators)
-[![Telegram Bot](https://img.shields.io/badge/TG_搜索机器人-@QuSouOfficialBot-229ED9)](https://t.me/QuSouOfficialBot?start=gh_awesome)
+[![Telegram Bot](https://img.shields.io/badge/TG_搜索机器人-@qs_official_bot-229ED9)](https://t.me/qs_official_bot?start=gh_awesome)
 [![AI & Tools Channel](https://img.shields.io/badge/官方工具频道-@QuSouTools-2563eb)](https://t.me/QuSouTools)
 [![Movie Channel](https://img.shields.io/badge/官方影视频道-@QuSouMovie-0ea5e9)](https://t.me/QuSouMovie)
 
 精选高质量、无 NSFW 与灰产干扰的**中文 Telegram 公开频道导航清单**（数据同步于 **2026-12-17** 北京时间），覆盖 AI 与大模型、编程开源、科技快讯、4K 影视网盘、电子书外刊、财经 Web3 与效率软件。
 
-> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **3,400 万+ 条历史与实时消息**、覆盖 **22 万+ 公开频道与群组**、浏览完整 **10,000+ 严格过滤的干净公开频道在线目录（含英文镜像 [`/en/`](https://qusou.app/en/) 与全文 `.md` 镜像）**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@QuSouOfficialBot](https://t.me/QuSouOfficialBot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
+> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **3,400 万+ 条历史与实时消息**、覆盖 **22 万+ 公开频道与群组**、浏览完整 **10,000+ 严格过滤的干净公开频道在线目录（含英文镜像 [`/en/`](https://qusou.app/en/) 与全文 `.md` 镜像）**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@qs_official_bot](https://t.me/qs_official_bot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
 
 ## 🤖 AI Agent / Remote MCP 一行接入（v2.2.0 · Spec `2025-11-25`）
 
@@ -27,7 +27,7 @@
 
 ## 🔥 官方频道与实时更新入口
 
-- 🔍 **[趣搜官网实时搜索](https://qusou.app/)** · **[Telegram Bot @QuSouOfficialBot](https://t.me/QuSouOfficialBot?start=gh_awesome)**（支持关键词与自然语言搜群、搜历史帖与网盘直链）
+- 🔍 **[趣搜官网实时搜索](https://qusou.app/)** · **[Telegram Bot @qs_official_bot](https://t.me/qs_official_bot?start=gh_awesome)**（支持关键词与自然语言搜群、搜历史帖与网盘直链）
 - 📢 **[Telegram 群主与频道主免费曝光指南 `/creators`](https://qusou.app/creators)**（[English `/en/creators`](https://qusou.app/en/creators) · 免费收录 SEO 档案、拉群送 7 天全站置顶、25% 广告分佣）
 - 🧭 **[中文频道可视化导航 `/nav`](https://qusou.app/nav)**（880+ 精选干净中文频道 · 18 大主题 · 拼音秒搜）· 🌐 **[English Directory `/en/nav`](https://qusou.app/en/nav)**（720+ 精选英文频道 · 14 类）
 - 🛠 **官方工具频道 [@QuSouTools](https://t.me/QuSouTools)**（[频道目录页](https://qusou.app/c/QuSouTools)）· 每日精选免费 AI 工具、GitHub 开源神器与效率软件
