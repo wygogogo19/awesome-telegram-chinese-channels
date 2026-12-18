@@ -1,7 +1,7 @@
 # Awesome Telegram Chinese Channels（优质中文 Telegram 频道精选导航）
 
 [![Live Directory](https://img.shields.io/badge/在线目录-qusou.app-0b6bcb)](https://qusou.app/)
-[![Index Scale](https://img.shields.io/badge/索引规模-22万%2B频道%20%C2%B7%203400万%2B帖-16a34a)](https://qusou.app/)
+[![Index Scale](https://img.shields.io/badge/索引规模-25万%2B频道%20%C2%B7%205256万%2B帖-16a34a)](https://qusou.app/)
 [![Chinese Directory](https://img.shields.io/badge/中文导航-/nav%20(880%2B)-0284c7)](https://qusou.app/nav)
 [![English Directory](https://img.shields.io/badge/English_Directory-/en/nav%20(720%2B)-0d9488)](https://qusou.app/en/nav)
 [![MCP Server](https://img.shields.io/badge/Remote_MCP-qusou.app%2Fmcp-7c3aed)](https://qusou.app/mcp)
@@ -11,13 +11,13 @@
 [![AI & Tools Channel](https://img.shields.io/badge/官方工具频道-@QuSouTools-2563eb)](https://t.me/QuSouTools)
 [![Movie Channel](https://img.shields.io/badge/官方影视频道-@QuSouMovie-0ea5e9)](https://t.me/QuSouMovie)
 
-精选高质量、无 NSFW 与灰产干扰的**中文 Telegram 公开频道导航清单**（数据同步于 **2026-12-17** 北京时间），覆盖 AI 与大模型、编程开源、科技快讯、4K 影视网盘、电子书外刊、财经 Web3 与效率软件。
+精选高质量、无 NSFW 与灰产干扰的**中文 Telegram 公开频道导航清单**（数据同步于 **2026-12-18** 北京时间），覆盖 AI 与大模型、编程开源、科技快讯、4K 影视网盘、电子书外刊、财经 Web3 与效率软件。
 
-> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **3,400 万+ 条历史与实时消息**、覆盖 **22 万+ 公开频道与群组**、浏览完整 **10,000+ 严格过滤的干净公开频道在线目录（含英文镜像 [`/en/`](https://qusou.app/en/) 与全文 `.md` 镜像）**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@qs_official_bot](https://t.me/qs_official_bot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
+> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **5,256 万+ 条历史与实时消息**、覆盖 **25 万+ 公开频道与群组**、浏览完整 **10,000+ 严格过滤的干净公开频道在线目录（含英文镜像 [`/en/`](https://qusou.app/en/) 与全文 `.md` 镜像）**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@qs_official_bot](https://t.me/qs_official_bot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
 
 ## 🤖 AI Agent / Remote MCP 一行接入（v2.2.0 · Spec `2025-11-25`）
 
-直接把 **3,400 万+ 条公开 Telegram 索引与 1,600 万+ 去重实时库** 接入 **Claude Code / Cursor / Windsurf / OpenClaw**：
+直接把 **5,256 万+ 条公开 Telegram 索引与 1,600 万+ 去重实时库** 接入 **Claude Code / Cursor / Windsurf / OpenClaw**：
 
 - **Streamable HTTP Endpoint**：`https://qusou.app/mcp`（免注册、免 API Key；每 IP 每日 **100 次免费调用**，`list_topics_and_categories` 永久免费，超额支持 Base/Solana USDC **x402 v2** 按次微支付或[开发者页](https://qusou.app/developers)预付 API Key）
 - **14 个只读工具（含 `outputSchema` / `readOnlyHint` 与 `qusou://` Resources）**：`search_telegram_posts`、`search_telegram_channels`、`get_channel_digest`、`get_daily_board`、`get_keyword_trends`、`check_scam_risk`、`get_channel_dossier`、`get_alpha_radar`、`batch_intelligence_scan`、`extract_leads_and_contacts`、`semantic_search_posts`、`search_posts_advanced`、`trace_message_spread`、`list_topics_and_categories`
