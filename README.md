@@ -3,8 +3,8 @@
 [![Live Directory](https://img.shields.io/badge/在线目录-qusou.app-0b6bcb)](https://qusou.app/)
 [![Index Scale](https://img.shields.io/badge/索引规模-28.6万%2B实体%20%C2%B7%205434万%2B帖-16a34a)](https://qusou.app/)
 [![Open Dataset](https://img.shields.io/badge/Open_Dataset-18%2C270_rows_%C2%B7_CC_BY_4.0-0f766e)](https://qusou.app/datasets)
-[![Chinese Directory](https://img.shields.io/badge/中文导航-/nav%20(880%2B)-0284c7)](https://qusou.app/nav)
-[![English Directory](https://img.shields.io/badge/English_Directory-/en/nav%20(720%2B)-0d9488)](https://qusou.app/en/nav)
+[![Chinese Directory](https://img.shields.io/badge/中文导航-/nav%20(872)-0284c7)](https://qusou.app/nav)
+[![English Site](https://img.shields.io/badge/English_Site-robotbase.cc-0d9488)](https://robotbase.cc/)
 [![MCP Server](https://img.shields.io/badge/Remote_MCP-qusou.app%2Fmcp-7c3aed)](https://qusou.app/mcp)
 [![Daily Digest](https://img.shields.io/badge/每日动态日报-Daily-10b981)](https://qusou.app/daily)
 [![For Owners](https://img.shields.io/badge/群主免费曝光-/creators-ea580c)](https://qusou.app/creators)
@@ -14,7 +14,7 @@
 
 精选高质量、无 NSFW 与灰产干扰的**中文 Telegram 公开频道导航清单**（数据同步于 **2026-12-19** 北京时间），覆盖 AI 与大模型、编程开源、科技快讯、4K 影视网盘、电子书外刊、财经 Web3 与效率软件。
 
-> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **5,434 万+ 条历史与实时消息**、覆盖 **28.6 万+ 公开频道与群组**、浏览完整 **10,000+ 严格过滤的干净公开频道在线目录（含英文镜像 [`/en/`](https://qusou.app/en/) 与全文 `.md` 镜像）**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@qs_official_bot](https://t.me/qs_official_bot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
+> 💡 本仓库静态收录 7 大垂类代表性高频频道；若需按关键词检索 **5,434 万+ 条历史与实时消息**、覆盖 **28.6 万+ 公开频道与群组**、浏览完整 **10,000+ 严格过滤的干净公开频道在线目录（英文站 [robotbase.cc](https://robotbase.cc/) 与全文 `.md` 镜像）**，请直接访问：**[趣搜 QuSou 在线目录](https://qusou.app/)** 或使用 Telegram 机器人 **[@qs_official_bot](https://t.me/qs_official_bot?start=gh_awesome)**（网页搜索支持一键携带搜索词直达 Bot）。
 
 > 📊 **规模口径**：截至 **2026-12-19**（北京时间），QuSou 已收录 **28.6 万+ 公开 Telegram 频道与群组**、**5,434 万+ 条公开消息**（2026-12-19 14:03 快照精确计数 286,568 实体 / 54,345,151 帖，取自 `/api/stats`；来源：QuSou 主库 PostgreSQL 精确 `count(*)`）。索引规模持续增长，实时数字以 [qusou.app](https://qusou.app/) 为准。
 
@@ -41,14 +41,14 @@
 ## 🔥 官方频道与实时更新入口
 
 - 🔍 **[趣搜官网实时搜索](https://qusou.app/)** · **[Telegram Bot @qs_official_bot](https://t.me/qs_official_bot?start=gh_awesome)**（支持关键词与自然语言搜群、搜历史帖与网盘直链）
-- 📢 **[Telegram 群主与频道主免费曝光指南 `/creators`](https://qusou.app/creators)**（[English `/en/creators`](https://qusou.app/en/creators) · 免费收录 SEO 档案、拉群送 7 天全站置顶、25% 广告分佣）
-- 🧭 **[中文频道可视化导航 `/nav`](https://qusou.app/nav)**（880+ 精选干净中文频道 · 18 大主题 · 拼音秒搜）· 🌐 **[English Directory `/en/nav`](https://qusou.app/en/nav)**（720+ 精选英文频道 · 14 类）
+- 📢 **[Telegram 群主与频道主免费曝光指南 `/creators`](https://qusou.app/creators)**（免费收录 SEO 档案、拉群送 7 天全站置顶、25% 广告分佣）
+- 🧭 **[中文频道可视化导航 `/nav`](https://qusou.app/nav)**（872 个精选频道 · 18 大主题 · 拼音秒搜）· 🌐 **[English Site — robotbase.cc](https://robotbase.cc/)**（英文 Telegram 搜索与频道目录，已替代原 `/en/` 镜像）
 - 🛠 **官方工具频道 [@QuSouTools](https://t.me/QuSouTools)**（[频道目录页](https://qusou.app/c/QuSouTools)）· 每日精选免费 AI 工具、GitHub 开源神器与效率软件
 - 🎬 **官方影视频道 [@QuSouMovie](https://t.me/QuSouMovie)**（[频道目录页](https://qusou.app/c/QuSouMovie)）· 每日精选 4K 电影、完结短剧与网盘资源
 - 📰 **[每日优质频道动态日报](https://qusou.app/daily)**（每日北京时间 06:00 自动从全库去重提炼精华动态）
 - 🎥 **[今日 4K 新片汇总](https://qusou.app/daily/movies)** · 🤖 **[AI/GitHub 开源榜](https://qusou.app/daily/ai-github)** · 💻 **[效率软件/脚本榜](https://qusou.app/daily/software)** · 📚 **[电子书/外刊榜](https://qusou.app/daily/ebooks)** · ☁️ **[夸克网盘精选](https://qusou.app/daily/quark-pan)** · ₿ **[Web3 研报资讯](https://qusou.app/daily/web3)**
 - 📊 **[2026-12 Telegram 中文频道生态研报](https://qusou.app/reports/2026-12)**（[Markdown 原文](https://qusou.app/reports/2026-12.md)）· ⚖️ **[搜索引擎横向对比（vs 极搜 / SOSO / TGStat / Telemetr）](https://qusou.app/vs)**
-- 🗂️ **[60 大场景专题](https://qusou.app/topics)** · **[60 热门标签 `/tags`](https://qusou.app/tags)** · **[21 个干净分类](https://qusou.app/categories)** · 🌐 **[English Directory (`/en/`)](https://qusou.app/en/)**
+- 🗂️ **[80 大专题](https://qusou.app/topics)** · **[60 热门标签 `/tags`](https://qusou.app/tags)** · **[21 个干净主题](https://qusou.app/categories)** · 🌐 **[English Site (robotbase.cc)](https://robotbase.cc/)**
 
 ---
 
