@@ -15,7 +15,7 @@ The **QuSou Telegram Chinese Channel Index (2026-12)** is a quality-gated direct
 - **Metadata only** — no message text, no private chats, no private group content, no user identities
 - **Quality-gated subset** — not a raw dump of the full QuSou index
 
-Context: as of 2026-12-19 (13:56 snapshot), QuSou indexes 28.6万+ public Telegram channels & groups (286,563 entities) and 5,434万+ public posts (54,344,050 posts), according to exact `count(*)` values from the QuSou primary PostgreSQL database. These figures grow continuously; use the live site for current numbers. This release is the stable, clean subset suitable for open publication, not the whole index.
+Context: as of 2026-12-19 14:03 (UTC+8, `/api/stats` snapshot), QuSou indexes 28.6万+ public Telegram channels & groups (286,568 entities) and 5,434万+ public posts (54,345,151 posts), according to exact `count(*)` values from the QuSou primary PostgreSQL database. These figures grow continuously; use the live site for current numbers. This release is the stable, clean subset suitable for open publication, not the whole index.
 
 ## Files
 
@@ -143,7 +143,7 @@ BibTeX:
 
 - [Open data hub](https://qusou.app/datasets) — all current and planned datasets
 - [Dataset page](https://qusou.app/datasets/telegram-chinese-channel-index) — methodology, preview, downloads, citation
-- [Live directory](https://qusou.app/) — search 28.6万+ public channels & groups and 5,434万+ posts (2026-12-19 13:56 snapshot; grows continuously)
+- [Live directory](https://qusou.app/) — search 28.6万+ public channels & groups and 5,434万+ posts (2026-12-19 14:03 snapshot; grows continuously)
 - [Remote MCP](https://qusou.app/mcp) — 14 read-only tools for agents, free daily quota
 - [Methodology](https://qusou.app/methodology) · [Developers](https://qusou.app/developers) · [Main repository](https://github.com/wygogogo19/awesome-telegram-chinese-channels)
 
