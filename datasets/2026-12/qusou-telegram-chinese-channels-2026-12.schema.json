@@ -1,0 +1,75 @@
+{
+  "dataset": {
+    "name": "QuSou Telegram Chinese Channel Index (2026-12)",
+    "snapshot": "2026-12-18",
+    "license": "CC BY 4.0"
+  },
+  "fields": [
+    {
+      "name": "username",
+      "type": "string",
+      "description": "Telegram public @username without the @ prefix"
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Public channel/group display title at snapshot time"
+    },
+    {
+      "name": "kind",
+      "type": "string",
+      "description": "channel or group"
+    },
+    {
+      "name": "members",
+      "type": "integer",
+      "description": "member_count at snapshot time (public profile value)"
+    },
+    {
+      "name": "posts_indexed",
+      "type": "integer",
+      "description": "Number of messages indexed by QuSou for this entity"
+    },
+    {
+      "name": "last_post_at",
+      "type": "string",
+      "description": "Date of latest indexed post (YYYY-MM-DD), empty if unknown"
+    },
+    {
+      "name": "quality_score",
+      "type": "number",
+      "description": "QuSou internal quality score (10-95); higher is better"
+    },
+    {
+      "name": "verified",
+      "type": "boolean",
+      "description": "Telegram verified flag (1/0)"
+    },
+    {
+      "name": "categories",
+      "type": "string",
+      "description": "Up to 2 QuSou category ids, semicolon separated (ai, code, tech, ...)"
+    },
+    {
+      "name": "topics",
+      "type": "string",
+      "description": "Up to 4 QuSou topic slugs, semicolon separated"
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "description": "Cleaned public channel description (max 150 chars, promotional contacts removed)"
+    },
+    {
+      "name": "telegram_url",
+      "type": "string",
+      "description": "https://t.me/{username}"
+    }
+  ],
+  "files": {
+    "full": "qusou-telegram-chinese-channels-2026-12.csv.gz",
+    "sample": "qusou-telegram-chinese-channels-2026-12.sample.csv",
+    "sha256": "574c1cda43029e8a095bd68c7d57aacbe2a2d8f80ebc3a72d85e2d5ecced2f8b",
+    "bytes": 1570103
+  }
+}
