@@ -49,7 +49,7 @@
 - 🎬 **官方影视频道 [@QuSouMovie](https://t.me/QuSouMovie)**（[频道目录页](https://qusou.app/c/QuSouMovie)）· 每日精选 4K 电影、完结短剧与网盘资源
 - 📰 **[每日优质频道动态日报](https://qusou.app/daily)**（每日北京时间 06:00 自动从全库去重提炼精华动态）
 - 🎥 **[今日 4K 新片汇总](https://qusou.app/daily/movies)** · 🤖 **[AI/GitHub 开源榜](https://qusou.app/daily/ai-github)** · 💻 **[效率软件/脚本榜](https://qusou.app/daily/software)** · 📚 **[电子书/外刊榜](https://qusou.app/daily/ebooks)** · ☁️ **[夸克网盘精选](https://qusou.app/daily/quark-pan)** · ₿ **[Web3 研报资讯](https://qusou.app/daily/web3)**
-- 📊 **[2026-12 Telegram 中文频道生态研报](https://qusou.app/reports/2026-12)**（[Markdown 原文](https://qusou.app/reports/2026-12.md)）· ⚖️ **[搜索引擎横向对比（vs 极搜 / SOSO / TGStat / Telemetr）](https://qusou.app/vs)**
+- 📊 **[2026-12 Telegram 中文频道生态研报](https://qusou.app/reports/2026-12)**（[Markdown 原文](https://qusou.app/reports/2026-12.md)）· ⚖️ **[搜索引擎横向对比（vs 极搜 / SOSO / TGStat / Telemetr）](https://qusou.app/vs)** · 🧭 **[极搜替代工具推荐](https://qusou.app/topic/jisou-alternative)**（去广告、免登录的 Telegram 中文搜索替代方案）
 - 🗂️ **[80 大专题](https://qusou.app/topics)** · **[60 热门标签 `/tags`](https://qusou.app/tags)** · **[21 个干净主题](https://qusou.app/categories)** · 🌐 **[English Site (robotbase.cc)](https://robotbase.cc/)**
 
 ---
