@@ -4,6 +4,7 @@
 [![Index Scale](https://img.shields.io/badge/索引规模-28.6万%2B实体%20%C2%B7%205434万%2B帖-16a34a)](https://qusou.app/)
 [![Open Dataset](https://img.shields.io/badge/Open_Dataset-18%2C270_rows_%C2%B7_CC_BY_4.0-0f766e)](https://qusou.app/datasets)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-qusou--telegram--chinese--channel--index-ffcc4d)](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle)](https://www.kaggle.com/datasets/morpheuswang8888/qusou-telegram-chinese-channel-index-2026-12)
 [![Chinese Directory](https://img.shields.io/badge/中文导航-/nav%20(872)-0284c7)](https://qusou.app/nav)
 [![English Site](https://img.shields.io/badge/English_Site-robotbase.cc-0d9488)](https://robotbase.cc/)
 [![MCP Server](https://img.shields.io/badge/Remote_MCP-qusou.app%2Fmcp-7c3aed)](https://qusou.app/mcp)
@@ -176,7 +177,7 @@
 
 ## 更多索引工具与指南
 
-- [开放数据集 `/datasets`](https://qusou.app/datasets) · [QuSou Telegram 中文频道精选索引（2026-12，18,270 行 · CC BY 4.0）](https://qusou.app/datasets/telegram-chinese-channel-index) · [Hugging Face Dataset](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) · [HF Storage Bucket](https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index)
+- [开放数据集 `/datasets`](https://qusou.app/datasets) · [QuSou Telegram 中文频道精选索引（2026-12，18,270 行 · CC BY 4.0）](https://qusou.app/datasets/telegram-chinese-channel-index) · [Hugging Face Dataset](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) · [HF Storage Bucket](https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index) · [Kaggle Dataset](https://www.kaggle.com/datasets/morpheuswang8888/qusou-telegram-chinese-channel-index-2026-12)
 - [Telegram 公开群组搜索指南（2026）](https://qusou.app/topic/telegram-group-search-guide)
 - [干净无广极搜替代方案](https://qusou.app/topic/jisou-alternative)
 - [Claude / MCP / Agent 中文频道合集](https://qusou.app/topic/claude-mcp-agent-channels)

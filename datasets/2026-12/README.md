@@ -2,7 +2,7 @@
 
 **Snapshot 2026-12-18** · **18,270 rows** · **12 fields** · **CC BY 4.0**
 
-[Dataset page](https://qusou.app/datasets/telegram-chinese-channel-index) · [Data hub](https://qusou.app/datasets) · [CSV.gz download](https://qusou.app/assets/datasets/qusou-telegram-chinese-channels-2026-12.csv.gz) · [Release v2026-12-dataset](https://github.com/wygogogo19/awesome-telegram-chinese-channels/releases/tag/v2026-12-dataset) · [Hugging Face Dataset](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) · [HF Storage Bucket](https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index)
+[Dataset page](https://qusou.app/datasets/telegram-chinese-channel-index) · [Data hub](https://qusou.app/datasets) · [CSV.gz download](https://qusou.app/assets/datasets/qusou-telegram-chinese-channels-2026-12.csv.gz) · [Release v2026-12-dataset](https://github.com/wygogogo19/awesome-telegram-chinese-channels/releases/tag/v2026-12-dataset) · [Hugging Face Dataset](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) · [Kaggle Dataset](https://www.kaggle.com/datasets/morpheuswang8888/qusou-telegram-chinese-channel-index-2026-12) · [HF Storage Bucket](https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index)
 
 ---
 
