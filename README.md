@@ -3,6 +3,7 @@
 [![Live Directory](https://img.shields.io/badge/在线目录-qusou.app-0b6bcb)](https://qusou.app/)
 [![Index Scale](https://img.shields.io/badge/索引规模-28.6万%2B实体%20%C2%B7%205434万%2B帖-16a34a)](https://qusou.app/)
 [![Open Dataset](https://img.shields.io/badge/Open_Dataset-18%2C270_rows_%C2%B7_CC_BY_4.0-0f766e)](https://qusou.app/datasets)
+[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-qusou--telegram--chinese--channel--index-ffcc4d)](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index)
 [![Chinese Directory](https://img.shields.io/badge/中文导航-/nav%20(872)-0284c7)](https://qusou.app/nav)
 [![English Site](https://img.shields.io/badge/English_Site-robotbase.cc-0d9488)](https://robotbase.cc/)
 [![MCP Server](https://img.shields.io/badge/Remote_MCP-qusou.app%2Fmcp-7c3aed)](https://qusou.app/mcp)
@@ -22,6 +23,7 @@
 
 **[QuSou Telegram 中文频道精选索引（2026-12）](https://qusou.app/datasets/telegram-chinese-channel-index)** 已开放下载，数据目录：**[qusou.app/datasets](https://qusou.app/datasets)**。本仓库 [`datasets/2026-12/`](datasets/2026-12/) 同步镜像全部文件，并发布 [Release v2026-12-dataset](https://github.com/wygogogo19/awesome-telegram-chinese-channels/releases/tag/v2026-12-dataset)。
 
+- **其他分发**：**Hugging Face Dataset**（[wygogogo/qusou-telegram-chinese-channel-index](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index)，Dataset Viewer 已就绪，18,270 行 × 12 列，可直接 `load_dataset` / streaming）· [HF Storage Bucket 镜像](https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index)（`resolve/<path>` 直链下载）。
 - **规模**：**18,270 行**（18,097 个公开频道 + 173 个公开群组），快照 **2026-12-18**；全量 gzip CSV **1,570,103 B**（SHA-256 `574c1cda43029e8a095bd68c7d57aacbe2a2d8f80ebc3a72d85e2d5ecced2f8b`），另附 50 行样本、JSON Schema 与 metadata。
 - **字段（12）**：`username`、`title`、`kind`、`members`、`posts_indexed`、`last_post_at`、`quality_score`、`verified`、`categories`、`topics`、`description`、`telegram_url`；含义见 [`schema.json`](datasets/2026-12/qusou-telegram-chinese-channels-2026-12.schema.json)。
 - **收录口径**：仅公开频道/群组元数据；与站点 sitemap 相同的严格质量门控（非 NSFW、安全文本、成员/活跃度阈值等），**不是全量 28.6 万实体的原始 dump**；不含私聊、私密群或普通用户身份信息；`description` 已去广告联系方式并截断 150 字符。
@@ -174,7 +176,7 @@
 
 ## 更多索引工具与指南
 
-- [开放数据集 `/datasets`](https://qusou.app/datasets) · [QuSou Telegram 中文频道精选索引（2026-12，18,270 行 · CC BY 4.0）](https://qusou.app/datasets/telegram-chinese-channel-index)
+- [开放数据集 `/datasets`](https://qusou.app/datasets) · [QuSou Telegram 中文频道精选索引（2026-12，18,270 行 · CC BY 4.0）](https://qusou.app/datasets/telegram-chinese-channel-index) · [Hugging Face Dataset](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) · [HF Storage Bucket](https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index)
 - [Telegram 公开群组搜索指南（2026）](https://qusou.app/topic/telegram-group-search-guide)
 - [干净无广极搜替代方案](https://qusou.app/topic/jisou-alternative)
 - [Claude / MCP / Agent 中文频道合集](https://qusou.app/topic/claude-mcp-agent-channels)

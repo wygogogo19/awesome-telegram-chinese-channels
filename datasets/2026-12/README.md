@@ -2,7 +2,7 @@
 
 **Snapshot 2026-12-18** · **18,270 rows** · **12 fields** · **CC BY 4.0**
 
-[Dataset page](https://qusou.app/datasets/telegram-chinese-channel-index) · [Data hub](https://qusou.app/datasets) · [CSV.gz download](https://qusou.app/assets/datasets/qusou-telegram-chinese-channels-2026-12.csv.gz) · [Release v2026-12-dataset](https://github.com/wygogogo19/awesome-telegram-chinese-channels/releases/tag/v2026-12-dataset)
+[Dataset page](https://qusou.app/datasets/telegram-chinese-channel-index) · [Data hub](https://qusou.app/datasets) · [CSV.gz download](https://qusou.app/assets/datasets/qusou-telegram-chinese-channels-2026-12.csv.gz) · [Release v2026-12-dataset](https://github.com/wygogogo19/awesome-telegram-chinese-channels/releases/tag/v2026-12-dataset) · [Hugging Face Dataset](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) · [HF Storage Bucket](https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index)
 
 ---
 
@@ -141,6 +141,9 @@ BibTeX:
 
 ## Related QuSou resources
 
+- [Hugging Face Dataset](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) — Dataset Viewer, `load_dataset`, streaming
+- [Hugging Face Storage Bucket](https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index) — object-storage download mirror
+- [2026-12 Chinese Telegram ecosystem report](https://qusou.app/reports/2026-12) · [JISO / 极搜 alternative guide](https://qusou.app/topic/jisou-alternative)
 - [Open data hub](https://qusou.app/datasets) — all current and planned datasets
 - [Dataset page](https://qusou.app/datasets/telegram-chinese-channel-index) — methodology, preview, downloads, citation
 - [Live directory](https://qusou.app/) — search 28.6万+ public channels & groups and 5,434万+ posts (2026-12-19 14:03 snapshot; grows continuously)
