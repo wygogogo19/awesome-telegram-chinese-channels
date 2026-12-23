@@ -1,0 +1,85 @@
+name: Update Live Index Stats
+
+on:
+  schedule:
+    - cron: "15 1 * * *" # 09:15 Beijing Time (UTC+8) daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch live stats and update repo
+        run: |
+          python3 - <<'PY'
+          import datetime, json, re, urllib.request
+          from pathlib import Path
+
+          req = urllib.request.Request(
+              "https://qusou.app/api/stats",
+              headers={"User-Agent": "qusou-awesome-stats-bot/1.0"},
+          )
+          with urllib.request.urlopen(req, timeout=30) as r:
+              live = json.loads(r.read().decode("utf-8"))
+
+          msgs = int(live["messages"])
+          chs = int(live["channels"])
+          grps = int(live["groups"])
+          cst = datetime.timezone(datetime.timedelta(hours=8))
+          ts = datetime.datetime.now(cst).strftime("%Y-%m-%d %H:%M CST")
+
+          sp = Path("data/stats.json")
+          data = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else {}
+          data.update({
+              "updated_at_cst": ts,
+              "messages": msgs,
+              "channels": chs,
+              "groups": grps,
+              "languages": ["en", "zh", "ar", "fa", "ru", "hi"],
+              "mcp_free_calls_per_day_per_ip": 1000,
+              "mcp_tier": "Free Beta",
+              "source": "https://qusou.app/api/stats",
+          })
+          sp.parent.mkdir(parents=True, exist_ok=True)
+          sp.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+          en_block = (
+              "<!-- STATS_START -->\n"
+              f"| Indexed Posts | Public Channels | Public Groups | Languages | Free MCP Quota | Last Synced |\n"
+              f"| ---: | ---: | ---: | :---: | :---: | :---: |\n"
+              f"| **{msgs:,}** | **{chs:,}** | **{grps:,}** | **6** (EN/ZH/AR/FA/RU/HI) | **1,000/day/IP** (Free Beta) | `{ts}` |\n"
+              "<!-- STATS_END -->"
+          )
+          zh_block = (
+              "<!-- STATS_START -->\n"
+              f"| 已索引公开帖子 | 公开频道 | 公开群组 | 支持语种 | 免费 MCP 额度 | 同步时间（北京时间） |\n"
+              f"| ---: | ---: | ---: | :---: | :---: | :---: |\n"
+              f"| **{msgs:,}** | **{chs:,}** | **{grps:,}** | **6 种**（中/英/阿/波斯/俄/印地） | **1,000 次/IP/日**（Free Beta） | `{ts}` |\n"
+              "<!-- STATS_END -->"
+          )
+
+          for fname, block in [("README.md", en_block), ("README_ZH.md", zh_block)]:
+              p = Path(fname)
+              if p.exists():
+                  t = p.read_text(encoding="utf-8")
+                  nt = re.sub(r"<!-- STATS_START -->.*?<!-- STATS_END -->", block, t, flags=re.S)
+                  if nt != t:
+                      p.write_text(nt, encoding="utf-8")
+          PY
+
+      - name: Commit updated stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet; then
+            git add data/stats.json README.md README_ZH.md
+            git commit -m "chore(stats): auto-refresh live QuSou index stats"
+            git push
+          else
+            echo "No changes to commit."
+          fi
