@@ -99,7 +99,7 @@ Full hub: **[https://qusou.app/guides](https://qusou.app/guides)**
 
 **[QuSou Telegram Chinese Channel Index (2026-12)](https://qusou.app/datasets/telegram-chinese-channel-index)** — **18,270 rows** (18,097 public channels + 173 public groups), 12 fields, strict non-NSFW quality gate.
 
-- **GitHub Mirror:** [`datasets/2026-12/`](datasets/2026-12/) · [Release v2026-12-dataset](https://github.com/wygogogo19/awesome-telegram-chinese-channels/releases/tag/v2026-12-dataset)
+- **GitHub Mirror:** [`datasets/2026-12/`](datasets/2026-12/) · [Release v2026-12-dataset](https://github.com/wygogogo19/qusou-telegram-index/releases/tag/v2026-12-dataset)
 - **Hugging Face:** [wygogogo/qusou-telegram-chinese-channel-index](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index)
 - **Kaggle:** [qusou-telegram-chinese-channel-index-2026-12](https://www.kaggle.com/datasets/morpheuswang8888/qusou-telegram-chinese-channel-index-2026-12)
 - **License:** CC BY 4.0 (docs & lists: CC0-1.0). Attribution: **QuSou 趣搜** (`https://qusou.app/`).
