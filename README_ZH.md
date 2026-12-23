@@ -30,7 +30,7 @@
 
 ## 📦 开放数据集（Open Dataset · CC BY 4.0）
 
-**[QuSou Telegram 中文频道精选索引（2026-12）](https://qusou.app/datasets/telegram-chinese-channel-index)** 已开放下载，数据目录：**[qusou.app/datasets](https://qusou.app/datasets)**。本仓库 [`datasets/2026-12/`](datasets/2026-12/) 同步镜像全部文件，并发布 [Release v2026-12-dataset](https://github.com/wygogogo19/awesome-telegram-chinese-channels/releases/tag/v2026-12-dataset)。
+**[QuSou Telegram 中文频道精选索引（2026-12）](https://qusou.app/datasets/telegram-chinese-channel-index)** 已开放下载，数据目录：**[qusou.app/datasets](https://qusou.app/datasets)**。本仓库 [`datasets/2026-12/`](datasets/2026-12/) 同步镜像全部文件，并发布 [Release v2026-12-dataset](https://github.com/wygogogo19/qusou-telegram-index/releases/tag/v2026-12-dataset)。
 
 - **其他分发**：**Hugging Face Dataset**（[wygogogo/qusou-telegram-chinese-channel-index](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index)，Dataset Viewer 已就绪，18,270 行 × 12 列，可直接 `load_dataset` / streaming）· [HF Storage Bucket 镜像](https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index)（`resolve/<path>` 直链下载）。
 - **规模**：**18,270 行**（18,097 个公开频道 + 173 个公开群组），快照 **2026-12-18**；全量 gzip CSV **1,570,103 B**（SHA-256 `574c1cda43029e8a095bd68c7d57aacbe2a2d8f80ebc3a72d85e2d5ecced2f8b`），另附 50 行样本、JSON Schema 与 metadata。
