@@ -1,0 +1,31 @@
+{
+  "updated_at_cst": "2026-12-23 09:39 CST",
+  "messages": 74834222,
+  "channels": 425487,
+  "groups": 2252,
+  "languages": [
+    "en",
+    "zh",
+    "ar",
+    "fa",
+    "ru",
+    "hi"
+  ],
+  "mcp_free_calls_per_day_per_ip": 1000,
+  "mcp_tier": "Free Beta",
+  "endpoints": {
+    "web_en": "https://qusou.app/en/",
+    "web_zh": "https://qusou.app/",
+    "web_ar": "https://qusou.app/ar/",
+    "web_fa": "https://qusou.app/fa/",
+    "web_ru": "https://qusou.app/ru/",
+    "web_hi": "https://qusou.app/hi/",
+    "bot": "https://t.me/qusouappbot",
+    "search_group": "https://t.me/QuSouSearch",
+    "qusou_mcp": "https://qusou.app/mcp",
+    "robotbase_mcp": "https://robotbase.cc/mcp",
+    "guides": "https://qusou.app/guides",
+    "developers": "https://qusou.app/developers"
+  },
+  "source": "https://qusou.app/api/stats"
+}
